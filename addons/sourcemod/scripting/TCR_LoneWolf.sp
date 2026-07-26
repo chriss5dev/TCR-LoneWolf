@@ -59,6 +59,8 @@ public void OnRegisterCustomRoles()
 {
 	g_crLoneWolf = RegisterCustomRole
 	(
+		//prototype version
+		1,
 		// char[] id,
 		"lonewolf",
 		// char[] displayName,
