@@ -22,7 +22,7 @@ public Plugin myinfo =
 	name = "TCR Lone Wolf",
 	author = "chriss5",
 	description = "Adds the Lone Wolf role using Treason Custom Roles (TCR) from chriss5's Treason API (TAPI).",
-	version = "1.0",
+	version = "1.01",
 	url = "http://www.sourcemod.net/"
 };
 
