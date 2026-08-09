@@ -30,7 +30,7 @@
     "LoneWolfTip"
     {
         "en"    "You are the Lone Wolf! Be the last man standing to win!"
-        "es"    "¡Eres el Lobo Solitario!\n ¡Tienes que ser la última persona en pie para ganar!"
+        "es"    "¡Eres el Lobo Solitario! ¡Tienes que ser la última persona en pie para ganar!"
     }
     "LW_StillAlive"
     {
