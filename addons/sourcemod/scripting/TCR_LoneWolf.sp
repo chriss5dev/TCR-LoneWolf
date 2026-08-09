@@ -29,6 +29,7 @@ public Plugin myinfo =
 public void OnPluginStart()
 {
 	HookEvent("round_start", E_RoundStart);
+	LoadTranslations("LoneWolf.phrases.txt");
 	
 	lwColor[0] = 215;
 	lwColor[1] = 200;
@@ -136,16 +137,16 @@ public void OnSoloWin(int client, int customRole)
 			if (IsClientInGame(i))
 			{
 				SetHudTextParams(ABOVECENTERTEXT_X, ABOVECENTERTEXT_Y, 3.0, 215, 200, 0, 255);
-				ShowHudText(i, AUTO_CHANNEL, "The Lone Wolf wins!");
+				ShowHudText(i, AUTO_CHANNEL, "%t", "LoneWolfWins");
 			}
 		}
 		
 		int random = GetRandomInt(1,3);
 		switch(random)
 		{
-			case 1: PrintToChatAll("\x07FFCC00The Lone Wolf wins! ...Wait, who's that?");
-			case 2: PrintToChatAll("\x07FFCC00The Lone Wolf wins! Who's the Don now!?");
-			case 3: PrintToChatAll("\x07FFCC00The Lone Wolf wins! He trusted nobody.");
+			case 1: PrintToChatAll("%t", "LW_Win1");
+			case 2: PrintToChatAll("%t", "LW_Win2");
+			case 3: PrintToChatAll("%t", "LW_Win3");
 		}
 	}
 }
@@ -156,8 +157,8 @@ public void OnClientAssignedCustomRole(int client, int customRoleIndex)
 	if(customRoleIndex == g_crLoneWolf)
 	{
 		g_LoneWolfClient = client;
-		PrintToChat(client, "\x07FFCC00You are the Lone Wolf! Be the last man standing to win!");
-		PrintHintText(client, "You are the Lone Wolf! Be the last man standing to win!");
+		PrintToChat(client, "\x07FFCC00%t", "LoneWolfTip");
+		PrintHintText(client, "%t", "LoneWolfTip");
 		EmitSoundToClient(client, "lonewolf/lw_assigned.wav", client, SNDCHAN_AUTO, 70, SND_NOFLAGS, 1.0);
 	}
 }
@@ -177,7 +178,7 @@ public void OnSoloStoppedRoundEnd(int client)
 			if (IsClientInGame(i))
 			{
 				SetHudTextParams(ABOVECENTERTEXT_X, ABOVECENTERTEXT_Y, 3.0, 215, 200, 0, 255);
-				ShowHudText(i, AUTO_CHANNEL, "A Lone Wolf is still alive!");
+				ShowHudText(i, AUTO_CHANNEL, "%t", "LW_StillAlive");
 				EmitSoundToClient(i, "lonewolf/lw_stillalive.wav", i, SNDCHAN_AUTO, 70, SND_NOFLAGS, 1.0);
 			}
 		}
