@@ -1,0 +1,41 @@
+"Phrases"
+{
+    //standard lone wolf victory
+    "LoneWolfWins"
+    {
+        "en"    "The Lone Wolf wins!"
+        "es"    "¡El Lobo Solitario ganó!"
+    
+    }
+
+    //random messages
+    "LW_Win1"
+    {
+        "en"    "FFCC00The Lone Wolf wins! ...Wait, who's that?"
+        "es"    "FFCC00¡El Lobo Solitario ganó! Espera... ¿Quién es?"
+    
+    }
+    "LW_Win2"
+    {
+        "en"    "FFCC00The Lone Wolf wins! Who's the Don now!?"
+        "es"    "FFCC00¡El Lobo Solitario ganó! ¿¡Quién es el Don ahora!?"
+    
+    }
+    "LW_Win3"
+    {
+        "en"    "FFCC00The Lone Wolf wins! He trusted nobody."
+        "es"    "FFCC00¡El Lobo Solitario ganó! Confió en nadie."
+    }
+    
+    "LoneWolfTip"
+    {
+        "en"    "You are the Lone Wolf! Be the last man standing to win!"
+        "es"    "¡Eres el Lobo Solitario! ¡Tienes que ser la última persona en pie para ganar!"
+    }
+    "LW_StillAlive"
+    {
+        "en"    "A Lone Wolf is still alive!"
+        "es"    "¡Un Lobo Solitario sigue vivo!"
+    }
+
+}
