@@ -1,6 +1,8 @@
 #include <sourcemod>
 #include <sdktools>
 #include <sdkhooks>
+
+#define TCR_PROTOTYPE_VERSION 1
 #include <treason>
 
 int g_crLoneWolf = -1;
@@ -22,7 +24,7 @@ public Plugin myinfo =
 	name = "TCR Lone Wolf",
 	author = "chriss5",
 	description = "Adds the Lone Wolf role using Treason Custom Roles (TCR) from chriss5's Treason API (TAPI).",
-	version = "1.01",
+	version = "1.2",
 	url = "http://www.sourcemod.net/"
 };
 
@@ -61,7 +63,7 @@ public void OnRegisterCustomRoles()
 	g_crLoneWolf = RegisterCustomRole
 	(
 		//prototype version
-		1,
+		TCR_PROTOTYPE_VERSION,
 		// char[] id,
 		"lonewolf",
 		// char[] displayName,
