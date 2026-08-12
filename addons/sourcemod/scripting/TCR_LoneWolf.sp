@@ -2,7 +2,7 @@
 #include <sdktools>
 #include <sdkhooks>
 
-#define TCR_PROTOTYPE_VERSION 1
+#define TCR_PROTOTYPE_VERSION 2
 #include <treason>
 
 int g_crLoneWolf = -1;
@@ -102,6 +102,8 @@ public void OnRegisterCustomRoles()
 		true,
 		// char[] poleModel,
 		"models/props_cluesystem/custom/lonewolf/pole.mdl",
+		// bool isConfirmed,
+		false,
 		// bool discardRoleAbilities,
 		true,
 		// bool discardRoleGadgets,
