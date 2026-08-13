@@ -5,7 +5,7 @@
     {
         "en"    "The Lone Wolf wins!"
         "es"    "¡El Lobo Solitario ganó!"
-    
+        "ro"    "Lupul Singuratic a câştigat!"
     }
 
     //random messages
@@ -13,29 +13,32 @@
     {
         "en"    "FFCC00The Lone Wolf wins! ...Wait, who's that?"
         "es"    "FFCC00¡El Lobo Solitario ganó! Espera... ¿Quién es?"
-    
+        "ro"    "FFCC00The Lupul Singuratic a câştigat! Staţi puţin. Cine-i acela?"
     }
     "LW_Win2"
     {
         "en"    "FFCC00The Lone Wolf wins! Who's the Don now!?"
         "es"    "FFCC00¡El Lobo Solitario ganó! ¿¡Quién es el Don ahora!?"
-    
+        "ro"    "FFCC00Lupul Singuratic a câştigat! Cine-i adevăratul Don acum!?"
     }
     "LW_Win3"
     {
         "en"    "FFCC00The Lone Wolf wins! He trusted nobody."
         "es"    "FFCC00¡El Lobo Solitario ganó! Confió en nadie."
+        "ro"    "FFCC00Lupul Singuratic a câştigat! El n-a avut încredere în nimeni."
     }
     
     "LoneWolfTip"
     {
         "en"    "You are the Lone Wolf! Be the last man standing to win!"
         "es"    "¡Eres el Lobo Solitario! ¡Tienes que ser la última persona en pie para ganar!"
+        "ro"    "Tu eşti Lupul Singuratic! Fi ultimul om rămas în viaţă pentru a câştiga!"
     }
     "LW_StillAlive"
     {
         "en"    "A Lone Wolf is still alive!"
         "es"    "¡Un Lobo Solitario sigue vivo!"
+        "ro"    "Un Lup Singuratic este încă în viaţă!"
     }
 
 }
