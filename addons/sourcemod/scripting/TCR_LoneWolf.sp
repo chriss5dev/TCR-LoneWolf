@@ -148,9 +148,9 @@ public void OnSoloWin(int client, int customRole)
 		int random = GetRandomInt(1,3);
 		switch(random)
 		{
-			case 1: PrintToChatAll("%t", "LW_Win1");
-			case 2: PrintToChatAll("%t", "LW_Win2");
-			case 3: PrintToChatAll("%t", "LW_Win3");
+			case 1: PrintToChatAll("\x07FFCC00%t", "LW_Win1");
+			case 2: PrintToChatAll("\x07FFCC00%t", "LW_Win2");
+			case 3: PrintToChatAll("\x07FFCC00%t", "LW_Win3");
 		}
 	}
 }
